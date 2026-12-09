@@ -6,7 +6,11 @@ BASE_PACKAGES = [
     "bat",  # Улучшенная версия cat
     "evince",  # Читалка PDF
     "xdotool",  # Dependency for ~/bin/cursor_tracker.sh
-    "mesa", "lib32-mesa", "xf86-video-nouveau", "xf86-video-intel", "vulkan-intel",  # Necessary drivers
+    "mesa", "lib32-mesa", "vulkan-intel",  # Intel UHD (i5-12450H): OpenGL iris + Vulkan ANV + 32-bit
+    "nvidia", "nvidia-utils", "lib32-nvidia-utils",  # RTX 4060 Laptop: проприетарный драйвер
+    "nvidia-prime",  # prime-run для оффлоада на NVIDIA
+    "intel-media-driver", "libva-utils",  # HW-декод видео на встройке (mpv, firefox)
+    "mesa-utils", "vulkan-tools",  # glxinfo / vulkaninfo для проверки
     "nvtop", # Позволяет посмотреть нагрузку на GPU в режиме терминала
     "npm",  # Зависимость для других компонентов
     "brightnessctl",  # Используется для управления яркостью (bin/brightness)
@@ -30,7 +34,6 @@ BASE_PACKAGES = [
     "pavucontrol",  # Управление звуком с графического интерфейса
     "redshift",  # Задает теплый цвет монитора в зависимости от времени
     "geoclue",  # Определение геопозиции для redshift (location-provider=geoclue2)
-    "scrot",  # Консольный софт для скринов
     "fastfetch",  # Вывод информации о системе и железе
     "rofi", "rofi-calc", "rofi-emoji",  # Меню приложений + доп.плагины
     "mat2",  # Очистка метаданных изображения
@@ -43,7 +46,6 @@ BASE_PACKAGES = [
     "sudo",  # Выполнение команд с правами root
     "ffmpeg",  # Утилита для работы с медиа
     "polybar",  # Верхняя панель с рабочими столами и управлением системой
-    "torbrowser-launcher",  # Лаунчер тора и служба для работы в фоне
     "dpkg",  # Средство для сборки Debian пакетов
     "gcc", "clang",  # Компилятор языка С и пакет для поддержки языка
     "git",  # Система контроля версий
@@ -53,10 +55,7 @@ BASE_PACKAGES = [
     "pulseaudio-alsa",  # Управление ALSA
     "ueberzug",  # Используется для отображения превью изображений и прочего медиа-контента
     "xclip",  # Работа с буфером обмена используя терминал
-    # "breeze", # TODO: Deprecated
-    "openvpn",  # Поддержка протокола OpenVPN
     "reflector",  # Получить последний список зеркал
-    # "uthash",  # TODO: Deprecated
     "slop",  # Получить координаты клика мыши
     "nano",  # Консольный редактор текста
     "lxappearance",  # Управления темами, иконками
@@ -66,15 +65,12 @@ BASE_PACKAGES = [
     "mpc",  # Минималистичный интерфейс командной строки для MPD
     "mpv",  # Просмотр видео
     "alsa-plugins", "alsa-utils",  # Плагины и утилиты для Alsa
-    # "alsa-tools",  # TODO: Deprecated
-    "network-manager-applet", "networkmanager-openvpn",
+    "network-manager-applet",
     "gparted",  # Работа с носителями в системе
     "intel-ucode",  # Микрокод для процессоров intel
     "gnu-netcat",  # Утилиты для работы с сетью
     "usbutils",  # Утилиты для работы с USB-устройствами
-    # "python-pyalsa",  # TODO: Deprecated
     "sshfs",  # Монтирование удаленных SSH каталогов локально
-    "netctl",  # Сетевой менеджер на основе CLI
     "openssh",  # Набор программ для поддержки SSH
     "shellcheck",  # Инструмент для анализа сценариев оболочки
     "noto-fonts-emoji",  # Для отображения emoji в rofi-menu
@@ -129,6 +125,5 @@ AUR_PACKAGES = [
     "bluetuith",  # TUI менеджер управления bluetooth
     "rofi-bluetooth-git",  # Управление bluetooth в rofi
     "anki",  # Программа для запоминания материала через карточки
-    "light",  # TODO: Нужен для управления яркостью amd (bin/brightness)
 ]
 

@@ -6,7 +6,6 @@ class Daemons:
     def enable_all_daemons():
         Daemons.__enable_network_daemon()
         Daemons.__enable_bluetooth_daemon()
-        Daemons.__enable_tor_daemon()
         Daemons.__enable_mpd_daemon()
 
     @staticmethod
@@ -23,8 +22,3 @@ class Daemons:
     def __enable_bluetooth_daemon():
         run("sudo systemctl enable bluetooth.service", "Автозапуск bluetooth.service")
         run("sudo systemctl start bluetooth.service", "Запуск bluetooth.service")
-
-    @staticmethod
-    def __enable_tor_daemon():
-        run("sudo systemctl enable tor.service", "Автозапуск tor.service")
-        run("sudo systemctl start tor.service", "Запуск tor.service")
