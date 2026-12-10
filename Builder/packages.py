@@ -73,6 +73,7 @@ BASE_PACKAGES = [
     "noto-fonts-cjk",  # Для отображения emoji в rofi-menu 1
     "gthumb",  # Просмотр и редактирование изображений 1 
     "gnome-disk-utility",  # Просмотр и редактирование дисков 1
+    "docker", "docker-compose", # 1
 ]
 
 DEV_PACKAGES = [
@@ -80,7 +81,7 @@ DEV_PACKAGES = [
     "pinta",  # Софт для рисования 1 
     "kdenlive",  # Монтаж видео 1
     "lazygit",  # Удобный интерфейс для управления git 1
-    "gcc-c++", "gdb", "clang-tools-extra", "pkg-config",  # C/C++ 1
+    "gdb", "pkg-config",  # C/C++ 1
     "filezilla",  # Работа с FTP из графической среды 1
     "xfce4-settings",  # Зависимость для thunar и thunar actions 1
     "keepassxc",  # Защищенный менеджер паролей 1

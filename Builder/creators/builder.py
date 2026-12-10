@@ -2,7 +2,7 @@ import packages
 
 from logger import Logger
 from shell import run
-from creators.software import AurBuilder, FirefoxCustomize
+from creators.software import AurBuilder, FirefoxCustomize, VSCodiumCustomize
 from creators.patches import PatchSystemBugs
 from creators.daemons import Daemons
 
@@ -40,6 +40,7 @@ class SystemConfiguration:
         SystemConfiguration.__install_pacman_packages(packages.BASE_PACKAGES)
         SystemConfiguration.__install_aur_packages(packages.AUR_PACKAGES)
         FirefoxCustomize.build()
+        VSCodiumCustomize.build()
 
     @staticmethod
     def __start_option_4():

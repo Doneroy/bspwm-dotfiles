@@ -7,7 +7,15 @@ class Daemons:
         Daemons.__enable_network_daemon()
         Daemons.__enable_bluetooth_daemon()
         Daemons.__enable_mpd_daemon()
+        Daemons.__enable_docker_daemon()
 
+    @staticmethod
+    def __enable_docker_daemon():
+        run("sudo systemctl enable docker.service", "Автозапуск docker.service")
+        run("sudo systemctl start docker.service", "Запуск docker.service")
+        run("sudo usermod -aG docker $USER", "Пользователь в группе docker (без sudo)")
+
+        
     @staticmethod
     def __enable_mpd_daemon():
         # mpd - пользовательский демон, поэтому запускается без sudo,
