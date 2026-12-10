@@ -2,7 +2,7 @@
 
     // Установить собственный шрифт и его размеры
     "editor.fontFamily": "'JetBrains Mono', 'bold', bold",
-    "editor.fontSize": 24,
+    "editor.fontSize": 14,
 
     // Установить иконки и настроить их
     "workbench.iconTheme": "material-icon-theme",
